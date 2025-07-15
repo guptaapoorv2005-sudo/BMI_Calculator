@@ -1,0 +1,151 @@
+.body{
+    font-family: "Open Sans", Verdana, Arial, sans-serif;
+}
+#title{
+    padding: 10px 160px;
+    color: #222222;
+    background-color: rgb(229, 242, 255);
+    margin-bottom: 30px;
+}
+#title h1{
+    font-weight: 400;
+}
+#title p{
+    font-size: 20px;
+    font-weight: 200;
+}
+main{
+    display: flex;
+    justify-content: center;
+}
+.box{
+    margin: 15px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    width: 575px;
+    box-shadow: 1px 3px 7px rgba(0,0,0,0.1);
+}
+.box-head{
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 80px;
+    color: white;
+    font-size: 23px;
+    font-weight: 500;
+    background-color: #005f71;
+}
+#unit{
+    font-size: 17px;
+    margin-top: 30px;
+    margin-left: 30px;
+    width: 200px;
+    display: flex;
+    border-radius: 5px;
+    border: 1px solid #005f71;
+}
+#unit div{
+    display: flex;
+    height: 40px;
+    width: 100px;
+    align-items: center;
+    justify-content: center;
+    transition: all ease-in 0.2s;
+    cursor: pointer;
+}
+.clicked{
+    background-color: #005f71;
+    color: white;
+}
+.not-clicked{
+    background-color: transparent;
+    color: black;
+}
+#unit div:hover{
+    background-color: #005f71;
+    color: white;
+}
+#h-w{
+    font-size: 22px;
+    font-weight: 500;
+    margin-top: 30px;
+    margin-left: 30px;
+    display: flex;
+}
+#height{
+    width: 275px;
+}
+#stand-values{
+    margin-top: 20px;
+    margin-left: 30px;
+    font-size: 18px;
+}
+.values{
+    border: 1px solid rgb(219, 219, 219);
+    border-radius: 5px;
+    height: 45px;
+    margin-right: 5px;
+    color: #005f71;
+}
+#feet{
+    width: 45px;
+}
+#inches{
+    width: 55px;
+    margin-left: 25px;
+}
+#pounds{
+    width: 75px;
+    margin-left: 50px;
+}
+#met-values{
+    display: none;
+    margin-top: 20px;
+    margin-left: 30px;
+    font-size: 18px;
+}
+#cm{
+    width: 75px;
+}
+#kg{
+    width: 75px;
+    margin-left: 95px;
+}
+#calculate{
+    border: none;
+    margin: 30px;
+    background-color: #005f71;
+    border-radius: 20px;
+    color: white;
+    font-size: 18px;
+    height: 40px;
+    width: 190px;
+    cursor: pointer;
+    transition: all ease-in 0.2s;
+}
+#calculate:hover{
+    background-color: white;
+    color: #005f71;
+    border: 1px solid #005f71;
+}
+.category{
+    padding-left: 25px;
+    display: flex;
+    align-items: center;
+    border-bottom: 1px solid rgb(219, 219, 219);
+    height: 50px;
+    font-size: 18px;
+}
+#range{
+    font-weight: 600;
+}
+.left{
+    font-weight: 600;
+    width: 300px;
+}
+.bmi-range{
+    background-color: rgb(179, 214, 249);
+}

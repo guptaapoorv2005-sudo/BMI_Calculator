@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div id="title">
+            <h1>Calculate your BMI</h1>
+            <p>Body mass index (BMI) is a measure of body fat based on height and weight that applies to adult men and women. Your BMI is just one piece of the puzzle. It’s based on height and weight but doesn’t take into account your muscle mass, bone density, or body composition. Your healthcare provider will consider whether your BMI is too high or too low for you.</p>
+        </div>
+    </header>
+    <main>
+        <div id="calculator" class="box">
+            <div class="box-head">BMI CALCULATOR</div>
+            <div id="unit">
+                <div id="standard" class="clicked">Standard</div>
+                <div id="metric" class="not-clicked">Metric</div>
+            </div>
+            <div id="h-w">
+                <div id="height">Height</div>
+                <div id="weight">Weight</div>
+            </div>
+            <div id="stand-values" >
+                <label for="feet"></label>
+                <select id="feet" class="values" name="feet">
+                <option value="" selected disabled></option>
+                <option value="3">3</option>
+                <option value="4">4</option>
+                <option value="5">5</option>
+                <option value="6">6</option>
+                <option value="7">7</option>
+                <option value="8">8</option>
+                </select>Feet
+                <label for="inches"></label>
+                <select id="inches" class="values" name="inches">
+                <option value="" selected disabled></option>
+                <option value="0">0</option>
+                <option value="1">1</option>
+                <option value="2">2</option>
+                <option value="3">3</option>
+                <option value="4">4</option>
+                <option value="5">5</option>
+                <option value="6">6</option>
+                <option value="7">7</option>
+                <option value="8">8</option>
+                <option value="9">9</option>
+                <option value="10">10</option>
+                <option value="11">11</option>
+                </select>Inches
+                <input type="text" class="values" id="pounds">Pounds
+            </div>
+            <div id="met-values">
+                <input type="text" id="cm" class="values">Centimeters
+                <input type="text" id="kg" class="values">Kilograms
+            </div>
+            <button id="calculate">Calculate Your BMI</button>
+        </div>
+        <div id="categories" class="box">
+            <div id="result" class="box-head">BMI CATEGORIES</div>
+            <div class="category">
+                <div class="left">BMI Category</div>
+                <div class="right" id="range">BMI Range</div>
+            </div>
+            <div class="category">
+                <div class="left">Underweight</div>
+                <div class="right">Below 18.5</div>
+            </div>
+            <div class="category">
+                <div class="left">Healthy</div>
+                <div class="right">18.5 - 24.9</div>
+            </div>
+            <div class="category">
+                <div class="left">Overweight</div>
+                <div class="right">25.0 - 29.9</div>
+            </div>
+            <div class="category">
+                <div class="left">Obesity</div>
+                <div class="right">30.0 or above</div>
+            </div>
+        </div>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
